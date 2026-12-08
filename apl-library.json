@@ -1,0 +1,20 @@
+{
+  "name": "qkabrine_automl",
+  "package": "qkabrine-automl",
+  "version": "1.0.0",
+  "title": "مكتبة qkabrine_automl للغة APL",
+  "description": "مكتبة qkabrine_automl للغة APL. كلمات عربية للغة APL تلف حزمة qkabrine_automl.",
+  "entry": "qkabrine_automl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qkabrine-automl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qkabrine_automl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qkabrine_automl"
+}
