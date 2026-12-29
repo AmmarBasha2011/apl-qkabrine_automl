@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة qkabrine_automl للغة APL
 
 مكتبة qkabrine_automl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qkabrine_automl`.
